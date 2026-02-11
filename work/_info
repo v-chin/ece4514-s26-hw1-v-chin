@@ -11,7 +11,7 @@ cModel Technology
 dC:/intelFPGA_lite/20.1
 vmult
 Z0 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
-Z1 !s110 1770796179
+Z1 !s110 1770797971
 !i10b 1
 !s100 >R0MA6[J>5aj0fR]WAJcE0
 Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
@@ -22,13 +22,13 @@ Z4 dC:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin
 w1770651494
 8C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult.sv
 FC:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult.sv
-!i122 61
+!i122 71
 L0 1 58
 Z5 OV;L;2020.1;71
 r1
 !s85 0
 31
-Z6 !s108 1770796179.000000
+Z6 !s108 1770797971.000000
 !s107 C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult.sv|
 !s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult.sv|
 !i113 1
@@ -38,17 +38,17 @@ vmult_tb
 R0
 R1
 !i10b 1
-!s100 ]1XYhcVZA@Q]=T>k8A_bb1
+!s100 9IH6F7YO8MY=k92R=YA1M0
 R2
-IXm=Yh=9UKfAiTF1Y7e2mQ0
+Ik]e]Cm3hRG8O6HScToHK=0
 R3
 S1
 R4
-w1770796175
+w1770797965
 8C:\Users\victoria\Documents\Github\ECE4514\ece4514-s26-hw1-v-chin\mult_tb.sv
 FC:\Users\victoria\Documents\Github\ECE4514\ece4514-s26-hw1-v-chin\mult_tb.sv
-!i122 62
-L0 3 170
+!i122 72
+L0 3 134
 R5
 r1
 !s85 0
