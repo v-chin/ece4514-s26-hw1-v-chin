@@ -1,0 +1,444 @@
+# Compile of mult.sv was successful.
+# Compile of mult_tb.sv was successful.
+# 2 compiles, 0 failed with no errors.
+vsim -gui work.mult_tb
+# vsim -gui work.mult_tb 
+# Start time: 01:48:44 on Feb 11,2026
+# Loading sv_std.std
+# Loading work.mult_tb
+# Loading work.mult
+add wave -position insertpoint sim:/mult_tb/*
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: victoria  Hostname: BATVT  ProcessID: 21472
+#           Attempting to use alternate WLF file "./wlftan9s8v".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlftan9s8v
+run -all
+# ** Error: 8-BIT TEST FAILED: 114 * 178 != 0
+#    Time: 400 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 64
+# ** Error: 8-BIT TEST FAILED: 16 * 48 != 20292
+#    Time: 2100 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 64
+# ** Error: 8-BIT TEST FAILED: 181 * 182 != 768
+#    Time: 3800 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 64
+# ** Error: 8-BIT TEST FAILED: 20 * 223 != 32942
+#    Time: 5500 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 64
+# ** Error: 8-BIT TEST FAILED: 187 * 235 != 4460
+#    Time: 7200 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 64
+# ** Error: 8-BIT TEST FAILED: 65 * 64 != 43945
+#    Time: 8900 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 64
+# ** Error: 8-BIT TEST FAILED: 138 * 3 != 4160
+#    Time: 10600 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 64
+# ** Error: 8-BIT TEST FAILED: 252 * 93 != 414
+#    Time: 12300 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 64
+# ** Error: 8-BIT TEST FAILED: 29 * 106 != 23436
+#    Time: 14 us  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 64
+# ** Error: 8-BIT TEST FAILED: 22 * 63 != 3074
+#    Time: 15700 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 64
+# ** Note: $stop    : C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv(69)
+#    Time: 15800 ns  Iteration: 0  Instance: /mult_tb
+# Break in Module mult_tb at C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv line 69
+# Compile of mult.sv was successful.
+# Compile of mult_tb.sv was successful.
+# 2 compiles, 0 failed with no errors.
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.mult_tb
+# Loading work.mult
+run -all
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# ** Error: 8-BIT TEST FAILED: 114 * 178 != 0
+#    Time: 400 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 16 * 48 != 20292
+#    Time: 2100 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 181 * 182 != 768
+#    Time: 3800 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 20 * 223 != 32942
+#    Time: 5500 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 187 * 235 != 4460
+#    Time: 7200 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 65 * 64 != 43945
+#    Time: 8900 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 138 * 3 != 4160
+#    Time: 10600 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 252 * 93 != 414
+#    Time: 12300 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 29 * 106 != 23436
+#    Time: 14 us  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 22 * 63 != 3074
+#    Time: 15700 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Note: $stop    : C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv(68)
+#    Time: 15800 ns  Iteration: 0  Instance: /mult_tb
+# Break in Module mult_tb at C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv line 68
+# Compile of mult.sv was successful.
+# Compile of mult_tb.sv was successful.
+# 2 compiles, 0 failed with no errors.
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.mult_tb
+# Loading work.mult
+run -all
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# ** Error: 8-BIT TEST FAILED: 114 * 178 != 0
+#    Time: 400 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 16 * 48 != 20292
+#    Time: 2100 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 181 * 182 != 768
+#    Time: 3800 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 20 * 223 != 32942
+#    Time: 5500 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 187 * 235 != 4460
+#    Time: 7200 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 65 * 64 != 43945
+#    Time: 8900 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 138 * 3 != 4160
+#    Time: 10600 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 252 * 93 != 414
+#    Time: 12300 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 29 * 106 != 23436
+#    Time: 14 us  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 22 * 63 != 3074
+#    Time: 15700 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Note: $stop    : C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv(68)
+#    Time: 15800 ns  Iteration: 1  Instance: /mult_tb
+# Break in Module mult_tb at C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv line 68
+# Compile of mult.sv was successful.
+# Compile of mult_tb.sv was successful.
+# 2 compiles, 0 failed with no errors.
+run -all
+restart -f
+restart -f
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.mult_tb
+# Loading work.mult
+run -all
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# ** Error: 8-BIT TEST FAILED: 114 * 178 != 0
+#    Time: 400 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 16 * 48 != 20292
+#    Time: 2100 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 181 * 182 != 768
+#    Time: 3800 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 20 * 223 != 32942
+#    Time: 5500 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 187 * 235 != 4460
+#    Time: 7200 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 65 * 64 != 43945
+#    Time: 8900 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 138 * 3 != 4160
+#    Time: 10600 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 252 * 93 != 414
+#    Time: 12300 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 29 * 106 != 23436
+#    Time: 14 us  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 22 * 63 != 3074
+#    Time: 15700 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Note: $stop    : C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv(68)
+#    Time: 15800 ns  Iteration: 1  Instance: /mult_tb
+# Break in Module mult_tb at C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv line 68
+# Compile of mult.sv was successful.
+# Compile of mult_tb.sv was successful.
+# 2 compiles, 0 failed with no errors.
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.mult_tb
+# Loading work.mult
+run -all
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# ** Error: 8-BIT TEST FAILED: 114 * 178 != 0
+#    Time: 400 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 16 * 48 != 0
+#    Time: 2200 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 181 * 182 != 0
+#    Time: 4 us  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 20 * 223 != 0
+#    Time: 5800 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 187 * 235 != 0
+#    Time: 7600 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 65 * 64 != 0
+#    Time: 9400 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 138 * 3 != 0
+#    Time: 11200 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 252 * 93 != 0
+#    Time: 13 us  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 29 * 106 != 0
+#    Time: 14800 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Error: 8-BIT TEST FAILED: 22 * 63 != 0
+#    Time: 16600 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 63
+# ** Note: $stop    : C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv(68)
+#    Time: 16700 ns  Iteration: 1  Instance: /mult_tb
+# Break in Module mult_tb at C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv line 68
+# Compile of mult.sv was successful.
+# Compile of mult_tb.sv was successful.
+# 2 compiles, 0 failed with no errors.
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.mult_tb
+# Loading work.mult
+run -all
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# 8-BIT TEST PASSED: 0 * 0 = 0
+# 8-BIT TEST PASSED: 114 * 178 = 20292
+# 8-BIT TEST PASSED: 16 * 48 = 768
+# 8-BIT TEST PASSED: 181 * 182 = 32942
+# 8-BIT TEST PASSED: 20 * 223 = 4460
+# 8-BIT TEST PASSED: 187 * 235 = 43945
+# 8-BIT TEST PASSED: 65 * 64 = 4160
+# 8-BIT TEST PASSED: 138 * 3 = 414
+# 8-BIT TEST PASSED: 252 * 93 = 23436
+# 8-BIT TEST PASSED: 29 * 106 = 3074
+# ** Note: $stop    : C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv(69)
+#    Time: 16800 ns  Iteration: 1  Instance: /mult_tb
+# Break in Module mult_tb at C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv line 69
+# A time value could not be extracted from the current line
+# Compile of mult.sv was successful.
+# Compile of mult_tb.sv failed with 8 errors.
+# 2 compiles, 1 failed with 8 errors.
+# Compile of mult.sv was successful.
+# Compile of mult_tb.sv was successful.
+# 2 compiles, 0 failed with no errors.
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.mult_tb
+# Loading work.mult
+run -all
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# ALL TESTS PASSED
+# ** Note: $stop    : C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv(79)
+#    Time: 65024600 ns  Iteration: 1  Instance: /mult_tb
+# Break in Module mult_tb at C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv line 79
+# Compile of mult.sv was successful.
+# Compile of mult_tb.sv failed with 8 errors.
+# 2 compiles, 1 failed with 8 errors.
+# Compile of mult.sv was successful.
+# Compile of mult_tb.sv was successful.
+# 2 compiles, 0 failed with no errors.
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.mult_tb
+# Loading work.mult
+run -all
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# Routine 1: 8-Bit Mutiplication
+# ALL TESTS PASSED
+# ** Note: $stop    : C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv(80)
+#    Time: 65024600 ns  Iteration: 1  Instance: /mult_tb
+# Break in Module mult_tb at C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv line 80
+# Compile of mult.sv was successful.
+# Compile of mult_tb.sv failed with 11 errors.
+# 2 compiles, 1 failed with 11 errors.
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.mult
+# Compile of mult.sv was successful.
+# Compile of mult_tb.sv was successful.
+# 2 compiles, 0 failed with no errors.
+run -all
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# Routine 1: 8-Bit Mutiplication
+# ALL TESTS PASSED
+# ** Note: $stop    : C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv(80)
+#    Time: 65024600 ns  Iteration: 1  Instance: /mult_tb
+# Break in Module mult_tb at C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv line 80
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.mult_tb
+# Loading work.mult
+# Compile of mult.sv was successful.
+# Compile of mult_tb.sv was successful.
+# 2 compiles, 0 failed with no errors.
+run -all
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# Routine 1: 8-Bit Mutiplication
+# ALL TESTS PASSED
+# ** Note: $stop    : C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv(158)
+#    Time: 65024600 ns  Iteration: 1  Instance: /mult_tb
+# Break in Module mult_tb at C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv line 158
+# Compile of mult.sv was successful.
+# Compile of mult_tb.sv was successful.
+# 2 compiles, 0 failed with no errors.
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.mult_tb
+# Loading work.mult
+run -all
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# Routine 2: 16-Bit Multiplication
+# ALL TESTS PASSED
+# ** Note: $stop    : C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv(158)
+#    Time: 471852600 ns  Iteration: 1  Instance: /mult_tb
+# Break in Module mult_tb at C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv line 158
+# Compile of mult.sv was successful.
+# Compile of mult_tb.sv was successful.
+# 2 compiles, 0 failed with no errors.
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.mult_tb
+# Loading work.mult
+run -all
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# Routine 2: 16-Bit Multiplication
+# ALL           0 TESTS PASSED
+# ** Note: $stop    : C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv(158)
+#    Time: 471852600 ns  Iteration: 1  Instance: /mult_tb
+# Break in Module mult_tb at C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv line 158
+# Compile of mult.sv was successful.
+# Compile of mult_tb.sv was successful.
+# 2 compiles, 0 failed with no errors.
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.mult_tb
+# Loading work.mult
+run -all
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# Routine 1: 8-Bit Mutiplication
+# ** Error: SOME TESTS FAILED:         511
+#    Time: 65024600 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 162
+# ** Note: $stop    : C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv(163)
+#    Time: 65024600 ns  Iteration: 1  Instance: /mult_tb
+# Break in Module mult_tb at C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv line 163
+# Compile of mult.sv was successful.
+# Compile of mult_tb.sv was successful.
+# 2 compiles, 0 failed with no errors.
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.mult_tb
+# Loading work.mult
+run -all
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# Routine 1: 8-Bit Mutiplication
+# ** Error: TESTS PASSED:       65025 | TESTS FAILED:         511
+#    Time: 65024600 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 162
+# ** Note: $stop    : C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv(163)
+#    Time: 65024600 ns  Iteration: 1  Instance: /mult_tb
+# Break in Module mult_tb at C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv line 163
+# Compile of mult.sv was successful.
+# Compile of mult_tb.sv was successful.
+# 2 compiles, 0 failed with no errors.
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.mult_tb
+# Loading work.mult
+run -all
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# Routine 1: 8-Bit Mutiplication
+# ** Error: TESTS PASSED:       65025 | TESTS FAILED:         511
+#    Time: 65024600 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 162
+# ** Note: $stop    : C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv(163)
+#    Time: 65024600 ns  Iteration: 1  Instance: /mult_tb
+# Break in Module mult_tb at C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv line 163
+# Compile of mult.sv was successful.
+# Compile of mult_tb.sv was successful.
+# 2 compiles, 0 failed with no errors.
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.mult_tb
+# Loading work.mult
+run -all
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# Routine 1: 8-Bit Mutiplication
+# ALL       65536 TESTS PASSED
+# ** Note: $stop    : C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv(163)
+#    Time: 65535600 ns  Iteration: 1  Instance: /mult_tb
+# Break in Module mult_tb at C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv line 163
+# Compile of mult.sv was successful.
+# Compile of mult_tb.sv was successful.
+# 2 compiles, 0 failed with no errors.
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.mult_tb
+# Loading work.mult
+run -all
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# Routine 2: 16-Bit Multiplication
+# ** Error: TESTS PASSED:      262145 | TESTS FAILED:     -262145
+#    Time: 471859800 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 162
+# ** Note: $stop    : C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv(163)
+#    Time: 471859800 ns  Iteration: 1  Instance: /mult_tb
+# Break in Module mult_tb at C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv line 163
+# Compile of mult.sv was successful.
+# Compile of mult_tb.sv failed with 4 errors.
+# 2 compiles, 1 failed with 4 errors.
+# Compile of mult.sv was successful.
+# Compile of mult_tb.sv was successful.
+# 2 compiles, 0 failed with no errors.
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.mult_tb
+# Loading work.mult
+run -all
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# Routine 2: 16-Bit Multiplication
+# ** Error: TESTS PASSED:      246610 | TESTS FAILED:     -246610
+#    Time: 443896800 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 167
+# ** Note: $stop    : C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv(169)
+#    Time: 443896800 ns  Iteration: 1  Instance: /mult_tb
+# Break in Module mult_tb at C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv line 169
+# Compile of mult.sv was successful.
+# Compile of mult_tb.sv was successful.
+# 2 compiles, 0 failed with no errors.
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.mult_tb
+# Loading work.mult
+run -all
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# Routine 2: 16-Bit Multiplication
+# ** Error: TESTS PASSED:      246610 | TESTS FAILED:          -4
+#    Time: 443896800 ns  Scope: mult_tb File: C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv Line: 167
+# ** Note: $stop    : C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv(169)
+#    Time: 443896800 ns  Iteration: 1  Instance: /mult_tb
+# Break in Module mult_tb at C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv line 169
+# Compile of mult.sv was successful.
+# Compile of mult_tb.sv was successful.
+# 2 compiles, 0 failed with no errors.
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.mult_tb
+# Loading work.mult
+run -all
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# Routine 2: 16-Bit Multiplication
+# ALL      246609 TESTS PASSED
+# ** Note: $stop    : C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv(169)
+#    Time: 443895 us  Iteration: 1  Instance: /mult_tb
+# Break in Module mult_tb at C:/Users/victoria/Documents/Github/ECE4514/ece4514-s26-hw1-v-chin/mult_tb.sv line 169
+run -all
