@@ -2,11 +2,12 @@
 
 module mult_tb;
 
-   localparam N = 32;
+   localparam N = 16;
    localparam MAX_VAL = 2**N - 1;
 
+   localparam NUM_EDGE_CASES = 3;
    localparam NUM_RANDOM_TRIALS = 50000;
-   logic [N-1:0] EDGE_TEST_CASE_VALUES [3] = '{0, 1, MAX_VAL};
+   logic [N-1:0] EDGE_TEST_CASE_VALUES [NUM_EDGE_CASES] = '{0, 1, MAX_VAL};
 
    logic clk;
    logic reset_n;
@@ -56,8 +57,8 @@ module mult_tb;
          @(posedge clk);
       end
       // -- TEST 8-BITS -- //
-      if (N == 8) begin
-         $display("Routine 1: 8-Bit Mutiplication");
+      if (N == 16) begin
+         $display("Routine 2: 16-Bit Mutiplication");
          for (int i = 0; i <= MAX_VAL; i++) begin
             for (int j = 0; j <= MAX_VAL; j++) begin
                wait(!busy);
@@ -88,8 +89,8 @@ module mult_tb;
          else if (N == 32)
             $display("Routine 3: 32-Bit Multiplication");
          
-         // --- TEST MULTIPLICATION BY 0 and 1 --- //
-         for (int i = 0; i < 3; i++) begin
+         // --- TEST EDGE CASES (MULTIPLICATION BY 0, 1, MAX_VAL) --- //
+         for (int i = 0; i < NUM_EDGE_CASES; i++) begin
             wait(!busy);
 
             @(negedge clk);
@@ -106,9 +107,9 @@ module mult_tb;
             @(negedge clk);
             start = '0;
          end
-
-         // --- TEST RANDOM MULTIPLICATION --- //
-         for (int i = 0; i < (NUM_RANDOM_TRIALS - 3); i++) begin
+         
+         // --- TEST EVERY MULTIPLYING BITS IN EVERY POSSIBLE POSITION --- //
+         for (int i = 0; i < N; i++) begin
             wait(!busy);
 
             @(negedge clk);
@@ -118,19 +119,38 @@ module mult_tb;
                $error("TEST FAILED: %0d * %0d != %0d", a, b, product);
                
             @(negedge clk);
-            a = $urandom();
-            b = $urandom();
+            a = N'($urandom());
+            b = 1'b1 << i;
             start = '1;
 
             @(negedge clk);
             start = '0;
          end
-         assert (tests_passed == NUM_RANDOM_TRIALS)
+
+         // --- TEST RANDOM MULTIPLICATION --- //
+         repeat(NUM_RANDOM_TRIALS) begin
+            wait(!busy);
+
+            @(negedge clk);
+            assert(product == a * b)
+               tests_passed++;
+            else
+               $error("TEST FAILED: %0d * %0d != %0d", a, b, product);
+               
+            @(negedge clk);
+            a = N'($urandom());
+            b = N'($urandom());
+            start = '1;
+
+            @(negedge clk);
+            start = '0;
+         end
+         assert (tests_passed == NUM_RANDOM_TRIALS + 3 + N)
             $display("ALL %d TESTS PASSED", tests_passed);
          else
-            $error("TESTS PASSED: %d | TESTS FAILED: %d", tests_passed, NUM_RANDOM_TRIALS - tests_passed);
+            $error("TESTS PASSED: %d | TESTS FAILED: %d", tests_passed, NUM_RANDOM_TRIALS + 3 + N - tests_passed);
       end
       $stop;
    end
 
-   endmodule
+endmodule
